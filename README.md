@@ -1,4 +1,4 @@
-# 🛒 E-Commerce Fullstack System
+1. 🛒 E-Commerce Fullstack System
 
 Hệ thống thương mại điện tử hoàn chỉnh được chia thành 3 phần độc lập (Backend, Customer Frontend, Admin Dashboard).
 
@@ -12,3 +12,9 @@ Hệ thống thương mại điện tử hoàn chỉnh được chia thành 3 ph
 - **Language:** TypeScript.
 - **Frontend:** ReactJS, HTML5/CSS3 ,tailwind 4,...
 - **Backend:** Node.js/Express ,mongoose,cloudinary,socket.io,...
+2. Backend-task-manager
+Hệ thống quản lý task có backend hoàn chỉnh .
+
+## 🚀 Repository Thành Phần 
+
+* 🔧 **Backend API:** [backend-shop](https://github.com/hoangit25/tasks-manager.git)- Restful API được xây dựng bằng Node.js & TypeScript.
