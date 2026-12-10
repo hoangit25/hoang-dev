@@ -9,7 +9,7 @@ The project is deployed on both Vercel and a self-hosted Ubuntu Linux environmen
 | Application | Deployment Platform | Live Demo |
 |---|---|---|
 | Customer Storefront | Vercel | [View Demo](https://frontend-shop-gamma.vercel.app/) |
-| Admin Dashboard | Vercel | [View Demo](https://admin-managerment.vercel.app/) 
+| Admin Dashboard | Vercel | [View Demo](https://admin-managerment.vercel.app/admin) 
 Account admin demo : username:hoangfnguyen01072005@gmail.com , password:Hoang1725@ |
 | Backend API | Ubuntu + Cloudflare Tunnel|
 
