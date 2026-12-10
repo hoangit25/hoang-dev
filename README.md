@@ -105,7 +105,7 @@ The application is deployed using two approaches:
 ```text
                 Internet
                    |
-           Cloudflare Tunnel
+           Cloudflare Quick Tunnel
                    |
               Nginx Proxy
                    |
